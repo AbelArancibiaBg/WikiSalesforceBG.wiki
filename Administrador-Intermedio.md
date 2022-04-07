@@ -21,13 +21,13 @@ Guía de acceso rápido a los trails de Salesforce.
 </figure>
 
 ## **Seguridad de datos**  <a href="https://trailhead.salesforce.com/es-MX/content/learn/modules/data_security?trail_id=force_com_admin_intermediate" target="_blank">Módulo</a>
-1. Entendiendo <a href="https" target="_blank">Curso</a>
-2. Entendiendo <a href="https" target="_blank">Curso</a>
-3. Entendiendo <a href="https" target="_blank">Curso</a>
-4. Entendiendo <a href="https" target="_blank">Curso</a>
-5. Entendiendo <a href="https" target="_blank">Curso</a>
-6. Entendiendo <a href="https" target="_blank">Curso</a>
-7. Entendiendo <a href="https" target="_blank">Curso</a>
+1. Descripción general de la seguridad de datos <a href="https://trailhead.salesforce.com/es-MX/content/learn/modules/data_security/data_security_overview?trail_id=force_com_admin_intermediate" target="_blank">Curso</a>
+2. Controlar el acceso a la organización <a href="https://trailhead.salesforce.com/es-MX/content/learn/modules/data_security/data_security_org?trail_id=force_com_admin_intermediate" target="_blank">Curso</a>
+3. Controlar el acceso a los objetos <a href="https://trailhead.salesforce.com/es-MX/content/learn/modules/data_security/data_security_objects?trail_id=force_com_admin_intermediate" target="_blank">Curso</a>
+4. Controlar el acceso a los campos <a href="https://trailhead.salesforce.com/es-MX/content/learn/modules/data_security/data_security_fields?trail_id=force_com_admin_intermediate" target="_blank">Curso</a>
+5. Controlar el acceso a los registros <a href="https://trailhead.salesforce.com/es-MX/content/learn/modules/data_security/data_security_records?trail_id=force_com_admin_intermediate" target="_blank">Curso</a>
+6. Crear una jerarquía de funciones <a href="https://trailhead.salesforce.com/es-MX/content/learn/modules/data_security/data_security_roles?trail_id=force_com_admin_intermediate" target="_blank">Curso</a>
+7. Definir reglas de colaboración <a href="https://trailhead.salesforce.com/es-MX/content/learn/modules/data_security/data_security_sharing_rules?trail_id=force_com_admin_intermediate" target="_blank">Curso</a>
 
 ***
 
@@ -37,13 +37,9 @@ Guía de acceso rápido a los trails de Salesforce.
 </figure>
 
 ## **Picklist Administration**  <a href="https://trailhead.salesforce.com/es-MX/content/learn/modules/picklist_admin?trail_id=force_com_admin_intermediate" target="_blank">Módulo</a>
-1. Entendiendo <a href="https" target="_blank">Curso</a>
-2. Entendiendo <a href="https" target="_blank">Curso</a>
-3. Entendiendo <a href="https" target="_blank">Curso</a>
-4. Entendiendo <a href="https" target="_blank">Curso</a>
-5. Entendiendo <a href="https" target="_blank">Curso</a>
-6. Entendiendo <a href="https" target="_blank">Curso</a>
-7. Entendiendo <a href="https" target="_blank">Curso</a>
+1. Primeros pasos con las listas de selección <a href="https://trailhead.salesforce.com/es-MX/content/learn/modules/picklist_admin/picklist_admin_start?trail_id=force_com_admin_intermediate" target="_blank">Curso</a>
+2. Gestionar los valores de su lista de selección <a href="https://trailhead.salesforce.com/es-MX/content/learn/modules/picklist_admin/picklist_admin_manage?trail_id=force_com_admin_intermediate" target="_blank">Curso</a>
+3. Compartir valores con conjuntos de valores globales <a href="https://trailhead.salesforce.com/es-MX/content/learn/modules/picklist_admin/picklist_admin_global?trail_id=force_com_admin_intermediate" target="_blank">Curso</a>
 
 ***
 
@@ -52,14 +48,11 @@ Guía de acceso rápido a los trails de Salesforce.
          alt="img salesforce" width=100><figcaption></figcaption>
 </figure>
 
-## **Salesforce Flow**  <a href="https" target="_blank">https://trailhead.salesforce.com/es-MX/content/learn/modules/business_process_automation?trail_id=force_com_admin_intermediate</a>
-1. Entendiendo <a href="https" target="_blank">Curso</a>
-2. Entendiendo <a href="https" target="_blank">Curso</a>
-3. Entendiendo <a href="https" target="_blank">Curso</a>
-4. Entendiendo <a href="https" target="_blank">Curso</a>
-5. Entendiendo <a href="https" target="_blank">Curso</a>
-6. Entendiendo <a href="https" target="_blank">Curso</a>
-7. Entendiendo <a href="https" target="_blank">Curso</a>
+## **Salesforce Flow**  <a href="https://trailhead.salesforce.com/es-MX/content/learn/modules/business_process_automation?trail_id=force_com_admin_intermediate" target="_blank">Módulo</a>
+1. Seleccionar la herramienta de automatización correcta <a href="https" target="_blank">Curso</a>
+2. Automatizar los procesos de negocio sencillos con Process Builder <a href="https" target="_blank">Curso</a>
+3. Guiar a los usuarios por sus procesos de negocio con Flow Builder <a href="https" target="_blank">Curso</a>
+4. Personalizar el proceso de aprobación de registros <a href="https" target="_blank">Curso</a>
 
 ***
 
@@ -100,7 +93,7 @@ Guía de acceso rápido a los trails de Salesforce.
          alt="img salesforce" width=100><figcaption></figcaption>
 </figure>
 
-## **Salesforce Mobile App Rollout**  <a href="https" target="_blank">https://trailhead.salesforce.com/es-MX/content/learn/modules/salesforce1_rollout?trail_id=force_com_admin_intermediate</a>
+## **Salesforce Mobile App Rollout**  <a href="https://trailhead.salesforce.com/es-MX/content/learn/modules/salesforce1_rollout?trail_id=force_com_admin_intermediate" target="_blank">Módulo</a>
 1. Entendiendo <a href="https" target="_blank">Curso</a>
 2. Entendiendo <a href="https" target="_blank">Curso</a>
 3. Entendiendo <a href="https" target="_blank">Curso</a>
