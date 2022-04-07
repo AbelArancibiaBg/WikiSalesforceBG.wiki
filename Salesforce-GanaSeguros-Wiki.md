@@ -4,7 +4,7 @@ Lo básico para administrar Salesforce.
 
 <figure>
     <img src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/modules/data_modeling/c87f1c467561ff36a9bffdebcbc835e8_badge.png"
-         alt="Albuquerque, New Mexico">
+         alt="Albuquerque, New Mexico" width=100>
     <figcaption>A single track trail outside of Albuquerque, New Mexico.</figcaption>
 </figure>
 
