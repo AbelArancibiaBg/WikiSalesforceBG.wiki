@@ -9,9 +9,9 @@ Guía de acceso rápido a los trails de Salesforce.
 </figure>
 
 ## **Modelado de Datos**  
-1. Entendiendo Objetos Standars y Personalizados [Curso](https://trailhead.salesforce.com/en/content/learn/modules/data_modeling/objects_intro?trail_id=force_com_admin_beginner)
-2. Crear Relaciones de Objetos [Curso](https://trailhead.salesforce.com/en/content/learn/modules/data_modeling/object_relationships?trail_id=force_com_admin_beginner)
-3. Trabajando con el constructor de esquemas [Curso](https://trailhead.salesforce.com/en/content/learn/modules/data_modeling/schema_builder?trail_id=force_com_admin_beginner)
+1. Entendiendo Objetos Standars y Personalizados [Curso](https://trailhead.salesforce.com/es-MX/content/learn/modules/data_modeling/objects_intro?trail_id=force_com_admin_beginner)
+2. Crear Relaciones de Objetos [Curso](https://trailhead.salesforce.com/es-MX/content/learn/modules/data_modeling/object_relationships)
+3. Trabajando con el constructor de esquemas [Curso](https://trailhead.salesforce.com/es-MX/content/learn/modules/data_modeling/schema_builder)
 
 ***
 
