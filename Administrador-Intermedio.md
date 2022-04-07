@@ -49,10 +49,10 @@ Guía de acceso rápido a los trails de Salesforce.
 </figure>
 
 ## **Salesforce Flow**  <a href="https://trailhead.salesforce.com/es-MX/content/learn/modules/business_process_automation?trail_id=force_com_admin_intermediate" target="_blank">Módulo</a>
-1. Seleccionar la herramienta de automatización correcta <a href="https" target="_blank">Curso</a>
-2. Automatizar los procesos de negocio sencillos con Process Builder <a href="https" target="_blank">Curso</a>
-3. Guiar a los usuarios por sus procesos de negocio con Flow Builder <a href="https" target="_blank">Curso</a>
-4. Personalizar el proceso de aprobación de registros <a href="https" target="_blank">Curso</a>
+1. Seleccionar la herramienta de automatización correcta <a href="https://trailhead.salesforce.com/es-MX/content/learn/modules/business_process_automation/process_whichtool?trail_id=force_com_admin_intermediate" target="_blank">Curso</a>
+2. Automatizar los procesos de negocio sencillos con Process Builder <a href="https://trailhead.salesforce.com/es-MX/content/learn/modules/business_process_automation/process_builder?trail_id=force_com_admin_intermediate" target="_blank">Curso</a>
+3. Guiar a los usuarios por sus procesos de negocio con Flow Builder <a href="https://trailhead.salesforce.com/es-MX/content/learn/modules/business_process_automation/flow?trail_id=force_com_admin_intermediate" target="_blank">Curso</a>
+4. Personalizar el proceso de aprobación de registros <a href="https://trailhead.salesforce.com/es-MX/content/learn/modules/business_process_automation/approvals?trail_id=force_com_admin_intermediate" target="_blank">Curso</a>
 
 ***
 
@@ -62,13 +62,11 @@ Guía de acceso rápido a los trails de Salesforce.
 </figure>
 
 ## **AppExchange Basics**  <a href="https://trailhead.salesforce.com/es-MX/content/learn/modules/appexchange_basics?trail_id=force_com_admin_intermediate" target="_blank">Módulo</a>
-1. Entendiendo <a href="https" target="_blank">Curso</a>
-2. Entendiendo <a href="https" target="_blank">Curso</a>
-3. Entendiendo <a href="https" target="_blank">Curso</a>
-4. Entendiendo <a href="https" target="_blank">Curso</a>
-5. Entendiendo <a href="https" target="_blank">Curso</a>
-6. Entendiendo <a href="https" target="_blank">Curso</a>
-7. Entendiendo <a href="https" target="_blank">Curso</a>
+1. Primeros pasos con AppExchange <a href="https://trailhead.salesforce.com/es-MX/content/learn/modules/appexchange_basics/appexchange_basics_overview?trail_id=force_com_admin_intermediate" target="_blank">Curso</a>
+2. Navegar por AppExchange <a href="https://trailhead.salesforce.com/es-MX/content/learn/modules/appexchange_basics/appexchange_basics_navigate?trail_id=force_com_admin_intermediate" target="_blank">Curso</a>
+3. Explorar listas de AppExchange <a href="https://trailhead.salesforce.com/es-MX/content/learn/modules/appexchange_basics/appexchange_basics_listings?trail_id=force_com_admin_intermediate" target="_blank">Curso</a>
+4. Instalar paquete de AppExchange <a href="https://trailhead.salesforce.com/es-MX/content/learn/modules/appexchange_basics/appexchange_basics_install?trail_id=force_com_admin_intermediate" target="_blank">Curso</a>
+5. Conectarse y colaborar con la comunidad de AppExchange <a href="https://trailhead.salesforce.com/es-MX/content/learn/modules/appexchange_basics/appexchange_basics_community?trail_id=force_com_admin_intermediate" target="_blank">Curso</a>
 
 ***
 
@@ -78,13 +76,10 @@ Guía de acceso rápido a los trails de Salesforce.
 </figure>
 
 ## **Servicios externos**  <a href="https://trailhead.salesforce.com/es-MX/content/learn/modules/external-services?trail_id=force_com_admin_intermediate" target="_blank">Módulo</a>
-1. Entendiendo <a href="https" target="_blank">Curso</a>
-2. Entendiendo <a href="https" target="_blank">Curso</a>
-3. Entendiendo <a href="https" target="_blank">Curso</a>
-4. Entendiendo <a href="https" target="_blank">Curso</a>
-5. Entendiendo <a href="https" target="_blank">Curso</a>
-6. Entendiendo <a href="https" target="_blank">Curso</a>
-7. Entendiendo <a href="https" target="_blank">Curso</a>
+1. Primeros pasos con los servicios externos <a href="https://trailhead.salesforce.com/es-MX/content/learn/modules/external-services/get-started-with-external-services?trail_id=force_com_admin_intermediate" target="_blank">Curso</a>
+2. Definir una especificación de la API para un servicio externo <a href="https://trailhead.salesforce.com/es-MX/content/learn/modules/external-services/define-a-schema-for-an-external-service?trail_id=force_com_admin_intermediate" target="_blank">Curso</a>
+3. Registrar un servicio externo <a href="https://trailhead.salesforce.com/es-MX/content/learn/modules/external-services/register-an-external-service?trail_id=force_com_admin_intermediate" target="_blank">Curso</a>
+4. Utilizar servicios externos en un flujo <a href="https://trailhead.salesforce.com/es-MX/content/learn/modules/external-services/use-external-services-in-a-flow?trail_id=force_com_admin_intermediate" target="_blank">Curso</a>
 
 ***
 
