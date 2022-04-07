@@ -8,7 +8,7 @@ Guía de acceso rápido a los trails de Salesforce.
          alt="img salesforce" width=100><figcaption></figcaption>
 </figure>
 
-## **Fórmulas y validaciones**  
+## **Fórmulas y validaciones**  <a href="https://trailhead.salesforce.com/es-MX/content/learn/modules/point_click_business_logic?trail_id=force_com_admin_intermediate" target="_blank">Módulo</a>
 1. Usar campos de fórmula <a href="https://trailhead.salesforce.com/es-MX/content/learn/modules/point_click_business_logic/formula_fields?trail_id=force_com_admin_intermediate" target="_blank">Curso</a>
 2. Implementar campos de resumen <a href="https://trailhead.salesforce.com/es-MX/content/learn/modules/point_click_business_logic/roll_up_summary_fields?trail_id=force_com_admin_intermediate" target="_blank">Curso</a>
 3. Crear reglas de validación <a href="https://trailhead.salesforce.com/es-MX/content/learn/modules/point_click_business_logic/validation_rules?trail_id=force_com_admin_intermediate" target="_blank">Curso</a>
@@ -16,127 +16,95 @@ Guía de acceso rápido a los trails de Salesforce.
 ***
 
 <figure>
-    <img src=""
+    <img src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/modules/data_security/ee6440dbd70febb184ba0a8f7fcd70eb_badge.png"
          alt="img salesforce" width=100><figcaption></figcaption>
 </figure>
 
-## **Modelado**  
-1. Entendiendo <a href="https://www.markdownguide.org" target="_blank">Curso</a>
-2. Entendiendo <a href="https://www.markdownguide.org" target="_blank">Curso</a>
-3. Entendiendo <a href="https://www.markdownguide.org" target="_blank">Curso</a>
-4. Entendiendo <a href="https://www.markdownguide.org" target="_blank">Curso</a>
-5. Entendiendo <a href="https://www.markdownguide.org" target="_blank">Curso</a>
-6. Entendiendo <a href="https://www.markdownguide.org" target="_blank">Curso</a>
-7. Entendiendo <a href="https://www.markdownguide.org" target="_blank">Curso</a>
+## **Seguridad de datos**  <a href="https://trailhead.salesforce.com/es-MX/content/learn/modules/data_security?trail_id=force_com_admin_intermediate" target="_blank">Módulo</a>
+1. Entendiendo <a href="https" target="_blank">Curso</a>
+2. Entendiendo <a href="https" target="_blank">Curso</a>
+3. Entendiendo <a href="https" target="_blank">Curso</a>
+4. Entendiendo <a href="https" target="_blank">Curso</a>
+5. Entendiendo <a href="https" target="_blank">Curso</a>
+6. Entendiendo <a href="https" target="_blank">Curso</a>
+7. Entendiendo <a href="https" target="_blank">Curso</a>
 
 ***
 
 <figure>
-    <img src=""
+    <img src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/modules/picklist_admin/2f4c2bb3463638506f20f88902482531_badge.png"
          alt="img salesforce" width=100><figcaption></figcaption>
 </figure>
 
-## **Modelado**  
-1. Entendiendo <a href="https://www.markdownguide.org" target="_blank">Curso</a>
-2. Entendiendo <a href="https://www.markdownguide.org" target="_blank">Curso</a>
-3. Entendiendo <a href="https://www.markdownguide.org" target="_blank">Curso</a>
-4. Entendiendo <a href="https://www.markdownguide.org" target="_blank">Curso</a>
-5. Entendiendo <a href="https://www.markdownguide.org" target="_blank">Curso</a>
-6. Entendiendo <a href="https://www.markdownguide.org" target="_blank">Curso</a>
-7. Entendiendo <a href="https://www.markdownguide.org" target="_blank">Curso</a>
+## **Picklist Administration**  <a href="https://trailhead.salesforce.com/es-MX/content/learn/modules/picklist_admin?trail_id=force_com_admin_intermediate" target="_blank">Módulo</a>
+1. Entendiendo <a href="https" target="_blank">Curso</a>
+2. Entendiendo <a href="https" target="_blank">Curso</a>
+3. Entendiendo <a href="https" target="_blank">Curso</a>
+4. Entendiendo <a href="https" target="_blank">Curso</a>
+5. Entendiendo <a href="https" target="_blank">Curso</a>
+6. Entendiendo <a href="https" target="_blank">Curso</a>
+7. Entendiendo <a href="https" target="_blank">Curso</a>
 
 ***
 
 <figure>
-    <img src=""
+    <img src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/modules/business_process_automation/eee3b8f9f85dde3f6681645ded4aa215_badge.png"
          alt="img salesforce" width=100><figcaption></figcaption>
 </figure>
 
-## **Modelado**  
-1. Entendiendo <a href="https://www.markdownguide.org" target="_blank">Curso</a>
-2. Entendiendo <a href="https://www.markdownguide.org" target="_blank">Curso</a>
-3. Entendiendo <a href="https://www.markdownguide.org" target="_blank">Curso</a>
-4. Entendiendo <a href="https://www.markdownguide.org" target="_blank">Curso</a>
-5. Entendiendo <a href="https://www.markdownguide.org" target="_blank">Curso</a>
-6. Entendiendo <a href="https://www.markdownguide.org" target="_blank">Curso</a>
-7. Entendiendo <a href="https://www.markdownguide.org" target="_blank">Curso</a>
+## **Salesforce Flow**  <a href="https" target="_blank">https://trailhead.salesforce.com/es-MX/content/learn/modules/business_process_automation?trail_id=force_com_admin_intermediate</a>
+1. Entendiendo <a href="https" target="_blank">Curso</a>
+2. Entendiendo <a href="https" target="_blank">Curso</a>
+3. Entendiendo <a href="https" target="_blank">Curso</a>
+4. Entendiendo <a href="https" target="_blank">Curso</a>
+5. Entendiendo <a href="https" target="_blank">Curso</a>
+6. Entendiendo <a href="https" target="_blank">Curso</a>
+7. Entendiendo <a href="https" target="_blank">Curso</a>
 
 ***
 
 <figure>
-    <img src=""
+    <img src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/modules/appexchange_basics/4f6fbe64b38464ba090bc80b06994913_badge.png"
          alt="img salesforce" width=100><figcaption></figcaption>
 </figure>
 
-## **Modelado**  
-1. Entendiendo <a href="https://www.markdownguide.org" target="_blank">Curso</a>
-2. Entendiendo <a href="https://www.markdownguide.org" target="_blank">Curso</a>
-3. Entendiendo <a href="https://www.markdownguide.org" target="_blank">Curso</a>
-4. Entendiendo <a href="https://www.markdownguide.org" target="_blank">Curso</a>
-5. Entendiendo <a href="https://www.markdownguide.org" target="_blank">Curso</a>
-6. Entendiendo <a href="https://www.markdownguide.org" target="_blank">Curso</a>
-7. Entendiendo <a href="https://www.markdownguide.org" target="_blank">Curso</a>
+## **AppExchange Basics**  <a href="https://trailhead.salesforce.com/es-MX/content/learn/modules/appexchange_basics?trail_id=force_com_admin_intermediate" target="_blank">Módulo</a>
+1. Entendiendo <a href="https" target="_blank">Curso</a>
+2. Entendiendo <a href="https" target="_blank">Curso</a>
+3. Entendiendo <a href="https" target="_blank">Curso</a>
+4. Entendiendo <a href="https" target="_blank">Curso</a>
+5. Entendiendo <a href="https" target="_blank">Curso</a>
+6. Entendiendo <a href="https" target="_blank">Curso</a>
+7. Entendiendo <a href="https" target="_blank">Curso</a>
 
 ***
 
 <figure>
-    <img src=""
+    <img src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/modules/external-services/eb5d20079b7bf2fe5d3533ab7065a12d_badge.png"
          alt="img salesforce" width=100><figcaption></figcaption>
 </figure>
 
-## **Modelado**  
-1. Entendiendo <a href="https://www.markdownguide.org" target="_blank">Curso</a>
-2. Entendiendo <a href="https://www.markdownguide.org" target="_blank">Curso</a>
-3. Entendiendo <a href="https://www.markdownguide.org" target="_blank">Curso</a>
-4. Entendiendo <a href="https://www.markdownguide.org" target="_blank">Curso</a>
-5. Entendiendo <a href="https://www.markdownguide.org" target="_blank">Curso</a>
-6. Entendiendo <a href="https://www.markdownguide.org" target="_blank">Curso</a>
-7. Entendiendo <a href="https://www.markdownguide.org" target="_blank">Curso</a>
+## **Servicios externos**  <a href="https://trailhead.salesforce.com/es-MX/content/learn/modules/external-services?trail_id=force_com_admin_intermediate" target="_blank">Módulo</a>
+1. Entendiendo <a href="https" target="_blank">Curso</a>
+2. Entendiendo <a href="https" target="_blank">Curso</a>
+3. Entendiendo <a href="https" target="_blank">Curso</a>
+4. Entendiendo <a href="https" target="_blank">Curso</a>
+5. Entendiendo <a href="https" target="_blank">Curso</a>
+6. Entendiendo <a href="https" target="_blank">Curso</a>
+7. Entendiendo <a href="https" target="_blank">Curso</a>
 
 ***
 
 <figure>
-    <img src=""
+    <img src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/modules/salesforce1_rollout/b33a82a668c6851fdd4676bec64e305f_badge.png"
          alt="img salesforce" width=100><figcaption></figcaption>
 </figure>
 
-## **Modelado**  
-1. Entendiendo <a href="https://www.markdownguide.org" target="_blank">Curso</a>
-2. Entendiendo <a href="https://www.markdownguide.org" target="_blank">Curso</a>
-3. Entendiendo <a href="https://www.markdownguide.org" target="_blank">Curso</a>
-4. Entendiendo <a href="https://www.markdownguide.org" target="_blank">Curso</a>
-5. Entendiendo <a href="https://www.markdownguide.org" target="_blank">Curso</a>
-6. Entendiendo <a href="https://www.markdownguide.org" target="_blank">Curso</a>
-7. Entendiendo <a href="https://www.markdownguide.org" target="_blank">Curso</a>
-
-***
-
-<figure>
-    <img src=""
-         alt="img salesforce" width=100><figcaption></figcaption>
-</figure>
-
-## **Modelado**  
-1. Entendiendo <a href="https://www.markdownguide.org" target="_blank">Curso</a>
-2. Entendiendo <a href="https://www.markdownguide.org" target="_blank">Curso</a>
-3. Entendiendo <a href="https://www.markdownguide.org" target="_blank">Curso</a>
-4. Entendiendo <a href="https://www.markdownguide.org" target="_blank">Curso</a>
-5. Entendiendo <a href="https://www.markdownguide.org" target="_blank">Curso</a>
-6. Entendiendo <a href="https://www.markdownguide.org" target="_blank">Curso</a>
-7. Entendiendo <a href="https://www.markdownguide.org" target="_blank">Curso</a>
-
-***
-
-<figure>
-    <img src=""
-         alt="img salesforce" width=100><figcaption></figcaption>
-</figure>
-
-## **Modelado**  
-1. Entendiendo <a href="https://www.markdownguide.org" target="_blank">Curso</a>
-2. Entendiendo <a href="https://www.markdownguide.org" target="_blank">Curso</a>
-3. Entendiendo <a href="https://www.markdownguide.org" target="_blank">Curso</a>
-4. Entendiendo <a href="https://www.markdownguide.org" target="_blank">Curso</a>
-5. Entendiendo <a href="https://www.markdownguide.org" target="_blank">Curso</a>
-6. Entendiendo <a href="https://www.markdownguide.org" target="_blank">Curso</a>
-7. Entendiendo <a href="https://www.markdownguide.org" target="_blank">Curso</a>
+## **Salesforce Mobile App Rollout**  <a href="https" target="_blank">https://trailhead.salesforce.com/es-MX/content/learn/modules/salesforce1_rollout?trail_id=force_com_admin_intermediate</a>
+1. Entendiendo <a href="https" target="_blank">Curso</a>
+2. Entendiendo <a href="https" target="_blank">Curso</a>
+3. Entendiendo <a href="https" target="_blank">Curso</a>
+4. Entendiendo <a href="https" target="_blank">Curso</a>
+5. Entendiendo <a href="https" target="_blank">Curso</a>
+6. Entendiendo <a href="https" target="_blank">Curso</a>
+7. Entendiendo <a href="https" target="_blank">Curso</a>
