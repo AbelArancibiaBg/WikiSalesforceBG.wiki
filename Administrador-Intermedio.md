@@ -89,10 +89,10 @@ Guía de acceso rápido a los trails de Salesforce.
 </figure>
 
 ## **Salesforce Mobile App Rollout**  <a href="https://trailhead.salesforce.com/es-MX/content/learn/modules/salesforce1_rollout?trail_id=force_com_admin_intermediate" target="_blank">Módulo</a>
-1. Entendiendo <a href="https" target="_blank">Curso</a>
-2. Entendiendo <a href="https" target="_blank">Curso</a>
-3. Entendiendo <a href="https" target="_blank">Curso</a>
-4. Entendiendo <a href="https" target="_blank">Curso</a>
-5. Entendiendo <a href="https" target="_blank">Curso</a>
-6. Entendiendo <a href="https" target="_blank">Curso</a>
-7. Entendiendo <a href="https" target="_blank">Curso</a>
+1. Primeros pasos con su implementación de la aplicación Salesforce <a href="https://trailhead.salesforce.com/es-MX/content/learn/modules/salesforce1_rollout/salesforce1_rollout_intro?trail_id=force_com_admin_intermediate" target="_blank">Curso</a>
+2. Crear su estrategia de implementación <a href="https://trailhead.salesforce.com/es-MX/content/learn/modules/salesforce1_rollout/salesforce1_rollout_strategy?trail_id=force_com_admin_intermediate" target="_blank">Curso</a>
+3. Convertirse en un experto y evangelista móvil <a href="https://trailhead.salesforce.com/es-MX/content/learn/modules/salesforce1_rollout/salesforce1_rollout_expert?trail_id=force_com_admin_intermediate" target="_blank">Curso</a>
+4. Probar sus personalizaciones móviles <a href="https://trailhead.salesforce.com/es-MX/content/learn/modules/salesforce1_rollout/salesforce1_rollout_customize?trail_id=force_com_admin_intermediate" target="_blank">Curso</a>
+5. Planificar su implementación <a href="https://trailhead.salesforce.com/es-MX/content/learn/modules/salesforce1_rollout/salesforce1_rollout_plan?trail_id=force_com_admin_intermediate" target="_blank">Curso</a>
+6. Comunicar la implementación a la compañía <a href="https://trailhead.salesforce.com/es-MX/content/learn/modules/salesforce1_rollout/salesforce1_rollout_communicate?trail_id=force_com_admin_intermediate" target="_blank">Curso</a>
+7. Implementar la aplicación Salesforce para sus usuarios <a href="https://trailhead.salesforce.com/es-MX/content/learn/modules/salesforce1_rollout/salesforce1_rollout_go_live?trail_id=force_com_admin_intermediate" target="_blank">Curso</a>
