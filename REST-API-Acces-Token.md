@@ -1,0 +1,1 @@
+[Documentación Oficial](https://developer.salesforce.com/docs/atlas.en-us.api_iot.meta/api_iot/qs_auth_access_token.htm)
